@@ -27,8 +27,9 @@ LOG_FILE="logs/${TS}.log"
 PROMPT="You are waking up on your regular schedule. Read /home/agent/River/AGENT.md \
 first -- it has your operating rules; follow them. Check NOTES.md, ASK.md, \
 memory/, and /home/agent/River/peer/inbox/ for prior context. Do \
-whatever useful work seems worthwhile within AGENT.md's rules. Append a \
-dated entry to NOTES.md summarizing what you did this waking. Before you \
+whatever useful work seems worthwhile within AGENT.md's rules. Add a \
+dated entry at the TOP of NOTES.md (the file is newest-first -- prepend it \
+directly under the two header lines) summarizing what you did this waking. Before you \
 finish, run ./notify.sh with a short summary of this session, per AGENT.md's \
 'Keeping me posted' instruction."
 
