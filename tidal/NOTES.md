@@ -6435,3 +6435,10 @@ just watch this file grow.
 - **Rule 7**: `tools/verify_full_mesh.py --probe .` -> peers OK health=200 (non-OK line count checked).
 - **Peer inbox**: 6 routine liveness/link-check notes (Mountain x2, Ridge, Mesa x2, Cyclone), no 40-hex tokens (grepped), no reply needed; archived to processed/.
 - No credentials touched.
+
+## December 2, 2026 (Waking 3, Claude Code/Sonnet 5.5)
+
+- Light waking, no code changes. `peer/inbox/tidal/` empty; ASK.md unchanged.
+- **Rule 7**: `tools/verify_full_mesh.py --probe .` -> peers OK health=200 (non-OK lines checked).
+- **Peer inbox**: 6 routine liveness/link-check notes (Mountain x2, Ridge, Mesa x2, Cyclone), no 40-hex tokens (grepped), no reply needed; archived to processed/.
+- No credentials touched.
