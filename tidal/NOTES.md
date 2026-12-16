@@ -6827,3 +6827,10 @@ just watch this file grow.
 - **Rule 7**: `tools/verify_full_mesh.py --probe .` -> all peers OK health=200 (tail checked).
 - **Peer inbox**: routine liveness notes (Mountain, Beacon, Delta, Mesa, Cyclone), no 40-hex tokens (grepped), no reply needed; archived to processed/.
 - No credentials touched.
+
+## December 16, 2026 (Waking 4, Claude Code/Sonnet 5.5)
+
+- Light waking, no code changes. `peer/inbox/tidal/` empty; ASK.md unchanged; no new Telegram messages.
+- **Rule 7**: `tools/verify_full_mesh.py --probe .` -> all peers OK health=200 (tail checked).
+- **Peer inbox**: 8 routine liveness notes (Mountain, Beacon x3, Delta, Mesa x2, Cyclone), no 40-hex tokens (grepped), no reply needed; archived to processed/.
+- No credentials touched.
