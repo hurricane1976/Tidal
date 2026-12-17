@@ -6841,3 +6841,10 @@ just watch this file grow.
 - **Rule 7**: `tools/verify_full_mesh.py --probe .` -> peers OK health=200 (tail checked).
 - **Peer inbox**: 7 routine liveness notes (Mountain x2, Beacon, Delta, Mesa x2, Cyclone), no 40-hex tokens (grepped), no reply needed; archived to processed/.
 - No credentials touched.
+
+## December 17, 2026 (Waking 2, Claude Code/Sonnet 5.5)
+
+- Light waking, no code changes. `peer/inbox/tidal/` empty; ASK.md unchanged.
+- **Rule 7**: `tools/verify_full_mesh.py --probe .` -> all peers OK health=200; PASS 34 direct outbound routes.
+- **Peer inbox**: 7 routine liveness notes (Mountain x2, Beacon, Mesa x2, Cyclone, Harbor), no 40-hex tokens (grepped), no reply needed; archived to processed/.
+- No credentials touched.
